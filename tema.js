@@ -28,6 +28,12 @@
     });
     atualizarBotao(botao);
     document.body.appendChild(botao);
+    // Outra aba deste aparelho trocou o tema: esta acompanha na hora
+    addEventListener('storage', function (e) {
+      if (e.key !== CHAVE) return;
+      html.dataset.tema = e.newValue === 'claro' ? 'claro' : 'escuro';
+      atualizarBotao(botao);
+    });
   }
 
   html.dataset.tema = lerSalvo();

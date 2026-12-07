@@ -93,3 +93,34 @@ td.v, th.v { text-align: right; white-space: nowrap; }
 /* Botão claro/escuro (tema.js) numa faixa própria no alto, para não cobrir o "Sair" */
 .botao-tema { position: absolute; top: 4px; right: 8px; z-index: 1001; width: 44px; height: 44px; padding: 0;
   font-size: 1.2rem; background: var(--cartao); color: var(--texto); border: 2px solid var(--borda); border-radius: 999px; }
+/* No papel, sempre claro: tinta preta em papel branco, qualquer que seja o tema da tela */
+@media print {
+  :root {
+    color-scheme: light;
+    --fundo: #ffffff;
+    --texto: #111111;
+    --suave: #4a4a4a;
+    --destaque: #0a4d8c;
+    --destaque-texto: #ffffff;
+    --perigo: #b00020;
+    --perigo-texto: #ffffff;
+    --borda: #9aa7b4;
+    --cartao: #f1f4f8;
+    --linha: #ccd3dd;
+    --foco: #ff9800;
+    --erro-fundo: #fde8ec;
+    --erro-texto: #b00020;
+    --ok-fundo: #e3f4e5;
+    --ok-texto: #0b5d1e;
+    --alerta-fundo: #fff4cc;
+    --alerta-texto: #5c4300;
+    --alerta-borda: #8a6500;
+    --vivo-caixa: #ff6b2c;
+    --vivo-garcom: #ffc233;
+    --vivo-relatorios: #2ad4a0;
+    --vivo-estoque: #4da3ff;
+    --vivo-texto: #111111;
+  }
+  .botao-tema { display: none; }
+  body { padding-top: 0; }
+}
