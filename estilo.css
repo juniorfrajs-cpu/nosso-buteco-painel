@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f4f6f8; color: #1d2733; font-size: 16px; }
+main { max-width: 760px; margin: 0 auto; padding: 12px; }
+h1 { font-size: 1.4rem; margin: 0; }
+h2 { font-size: 1.1rem; margin: 0 0 8px; }
+.topo { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.cartao { background: #fff; border: 1px solid #d5dbe1; border-radius: 12px; padding: 12px; margin: 10px 0; }
+.linha { display: flex; flex-wrap: wrap; gap: 8px; align-items: end; }
+label { display: block; font-weight: 600; margin: 8px 0 4px; }
+input { font-size: 1rem; padding: 10px; border: 1px solid #9aa7b4; border-radius: 8px; width: 100%; }
+.linha label { flex: 1 1 140px; margin: 0; }
+button { font-size: 1rem; padding: 10px 14px; border-radius: 10px; border: 2px solid #0b4f8a; background: #0b4f8a; color: #fff; font-weight: 700; cursor: pointer; }
+button.secundario { background: #fff; color: #0b4f8a; }
+button.grande { width: 100%; margin-top: 12px; padding: 14px; }
+.abas { display: flex; gap: 8px; margin-bottom: 8px; }
+.abas button { flex: 1; background: #fff; color: #0b4f8a; }
+.abas button.ativa { background: #0b4f8a; color: #fff; }
+.mensagem { border-radius: 10px; padding: 10px; margin: 8px 0; border: 1px solid; font-weight: 600; }
+.mensagem.ok { background: #e6f4ea; color: #14532d; border-color: #2f7d47; }
+.mensagem.alerta { background: #fff4cc; color: #5c4300; border-color: #8a6500; }
+.mensagem.erro { background: #fde8e8; color: #7f1d1d; border-color: #b42318; }
+.numeros { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
+.numero { background: #fff; border: 1px solid #d5dbe1; border-radius: 12px; padding: 10px; }
+.numero .rotulo { font-size: .85rem; color: #4b5a68; }
+.numero .valor { font-size: 1.35rem; font-weight: 800; overflow-wrap: anywhere; }
+table { width: 100%; border-collapse: collapse; }
+td, th { padding: 6px 4px; border-bottom: 1px solid #e3e7eb; text-align: left; vertical-align: top; }
+td.v, th.v { text-align: right; white-space: nowrap; }
+.suave { color: #4b5a68; font-size: .9rem; }
+.rodape { text-align: center; margin-top: 20px; }
+.evento { padding: 8px 0; border-bottom: 1px solid #e3e7eb; overflow-wrap: anywhere; }
+.evento .hora { color: #4b5a68; font-size: .85rem; margin-right: 6px; }
+.evento.sensivel { border-left: 4px solid #b42318; padding-left: 8px; }

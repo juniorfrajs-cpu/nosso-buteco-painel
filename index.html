@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>Nosso Buteco — painel</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+  <header class="topo">
+    <h1>Nosso Buteco</h1>
+    <button id="sair" class="secundario" type="button" hidden>Sair</button>
+  </header>
+  <div id="msg" class="mensagem" role="alert" hidden></div>
+
+  <form id="entrar" class="cartao" hidden>
+    <h2>Entrar</h2>
+    <label for="email">E-mail</label>
+    <input id="email" type="email" autocomplete="username" autocapitalize="none" required>
+    <label for="senha">Senha</label>
+    <input id="senha" type="password" autocomplete="current-password" required>
+    <button class="grande" type="submit">Entrar</button>
+  </form>
+
+  <div id="app" hidden>
+    <nav class="abas">
+      <button type="button" data-aba="agora" class="ativa">Agora</button>
+      <button type="button" data-aba="historico">Histórico</button>
+    </nav>
+    <p id="vida" class="mensagem"></p>
+    <section id="aba-agora"></section>
+    <section id="aba-historico" hidden>
+      <form id="periodo" class="cartao linha">
+        <label>De <input id="de" type="date" required></label>
+        <label>Até <input id="ate" type="date" required></label>
+        <button type="submit">Ver</button>
+      </form>
+      <div id="historico"></div>
+    </section>
+  </div>
+  <p class="suave rodape">Painel só para ver: nada aqui muda as vendas do quiosque.</p>
+</main>
+<script src="config.js"></script>
+<script type="module" src="painel.js"></script>
+</body>
+</html>
